@@ -4,7 +4,9 @@
 #include "./binary_tree.cpp"
 // #include "./insertion_sort.cpp"
 // #include "./merge_sort.cpp"
-#include "./heap_sort.cpp"
+// #include "./heap_sort.cpp"
+// #include "./quick_sort.cpp"
+#include "./greedy_algorithm.cpp"
 
 int main() {
     // test_stack();
@@ -14,7 +16,9 @@ int main() {
 
     // test_insertion_sort();
     // test_merge_sort();
-    test_heap_sort();
+    // test_heap_sort();
+    // test_quick_sort();
+    run_greedy_algorithm();
 
     return 0;
 }
