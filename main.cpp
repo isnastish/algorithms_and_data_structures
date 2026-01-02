@@ -6,7 +6,9 @@
 // #include "./merge_sort.cpp"
 // #include "./heap_sort.cpp"
 // #include "./quick_sort.cpp"
-#include "./greedy_algorithm.cpp"
+// #include "./greedy_algorithm.cpp"
+// #include "./huffman.cpp"
+#include "./mst_algorithm.cpp"
 
 int main() {
     // test_stack();
@@ -18,7 +20,10 @@ int main() {
     // test_merge_sort();
     // test_heap_sort();
     // test_quick_sort();
-    run_greedy_algorithm();
+    // run_greedy_algorithm();
+    // run_huffman_algorithm();
+
+    run_kruskal_and_prim_algorithms();
 
     return 0;
 }
